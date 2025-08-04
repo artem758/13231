@@ -1,0 +1,5 @@
+{
+  "main": "main_screen",
+  "auth": "auth_screen",
+  "modules": ["chat", "voice", "vision", "description"]
+}

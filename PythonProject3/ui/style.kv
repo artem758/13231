@@ -1,0 +1,18 @@
+<StartScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Button:
+            text: "Login"
+            on_press: root.manager.current = 'login'
+        Button:
+            text: "Register"
+            on_press: root.manager.current = 'register'
+
+<LoginScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Label:
+            text: "Login"
+        Button:
+            text: "Back"
+            on_press: root.manager.current = 'start'

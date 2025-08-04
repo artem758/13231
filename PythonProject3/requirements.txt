@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+torch
+transformers
+openai-whisper
+coqui-ai
+lavis
+ultralytics

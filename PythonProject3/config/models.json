@@ -1,0 +1,5 @@
+{
+  "deepseek": { "enabled": true, "api_key": "YOUR_KEY" },
+  "xtts": { "lang": "ru", "voice": "neutral" },
+  "blip2": { "mode": "fast" }
+}
